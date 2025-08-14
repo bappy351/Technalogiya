@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Shopify CLI cache
+.shopify/
+
+# Local environment variables
+.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/

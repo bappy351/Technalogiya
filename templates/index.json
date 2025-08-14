@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "16358455843c79843d": {
+      "type": "section-slideshow-v1",
+      "blocks": {
+        "16358455843c79843d-0": {
+          "type": "slideshow",
+          "settings": {
+            "select_position_content": "left",
+            "select_textalign_content": "left",
+            "block_title_top1": "Style Destination",
+            "color_block_title_top1": "#111111",
+            "font_size_top1": 18,
+            "fonts_sub_1": "",
+            "effect_title1": "bounce",
+            "block_title_top": "Spring Collection",
+            "color_block_title_top": "#111111",
+            "font_size_title_top": 80,
+            "fonts_title_top": "",
+            "effect_title": "bounce",
+            "block_title_top2": "An electronic title provides the same information as a paper title<br> and requires the same documents as a paper title.",
+            "color_block_title_top2": "#111111",
+            "font_size_top2": 20,
+            "fonts_sub_2": "",
+            "effect_title2": "bounce",
+            "block_buton": "Shop Now",
+            "color_block_button": "#ffffff",
+            "font_size_button": 14,
+            "fonts_button": "",
+            "color_hover_button": "#ffffff",
+            "color_hover_text": "#000000",
+            "block_url": "shopify://collections/all",
+            "effect_title3": "bounce",
+            "ena_slide_video": false,
+            "url_ytb_video": "",
+            "block_banerimage": "shopify://shop_images/show2_b837e7c7-064c-41fd-a8b2-523e9d2b429f.png",
+            "block_banerimage_mb": "shopify://shop_images/show2_b837e7c7-064c-41fd-a8b2-523e9d2b429f.png"
+          }
+        }
+      },
+      "block_order": [
+        "16358455843c79843d-0"
+      ],
+      "settings": {
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    },
+    "1635845588fd313569": {
+      "type": "section-banner-v3",
+      "settings": {
+        "margin_top": "",
+        "margin_bottom": "",
+        "sub_title1": "",
+        "title_banner1": "",
+        "banner_img1": "shopify://shop_images/banner1_24fb44a1-8b7f-4791-9dbc-b47c47eeda85.png",
+        "button_banner1": "",
+        "url_button_banner1": "shopify://collections/all",
+        "sub_title2": "",
+        "title_banner2": "",
+        "banner_img2": "shopify://shop_images/banner2_91396419-bf34-4133-98c6-f2dee355e52f.png",
+        "button_banner2": "",
+        "url_button_banner2": "shopify://collections/all",
+        "sub_title3": "",
+        "title_banner3": "",
+        "button_banner3": "",
+        "url_button_banner3": "shopify://collections/all",
+        "banner_img3": "shopify://shop_images/banner4_cdc89041-5a6e-4e95-b619-3d10980f74bc.png",
+        "color_subtitle": "#000000",
+        "color_title_banner": "#ffffff",
+        "color_url": "#ffffff",
+        "color_url_hover": "#f2f2f2"
+      }
+    },
+    "1635845631e7a42e88": {
+      "type": "section-product-v1",
+      "settings": {
+        "title_heading": "Last Collection",
+        "color_title": "#4e4e4e",
+        "sub-title1": "d",
+        "select_collection": "best-seller",
+        "products_limit": 8,
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    },
+    "16358456355ed90dc3": {
+      "type": "section-banner-v2",
+      "settings": {
+        "select_pos": "right",
+        "img_banner1": "shopify://shop_images/show3_7f459c17-9bd7-443b-94b7-7cf9683a1a8a.png",
+        "img_banner1_mb": "shopify://shop_images/show3_7f459c17-9bd7-443b-94b7-7cf9683a1a8a.png",
+        "title_banner": "SAMRAT",
+        "color_title": "#ffffff",
+        "sub_title": "Improve title processing with technology <br>that creates greater collateral management <br>efficiency with comprehensive, web-based Electronic",
+        "color_sub_title": "#ffffff",
+        "button_1": "View More",
+        "color_btn": "#111111",
+        "bg_btn": "#ffffff",
+        "color_btn_hover": "#ffffff",
+        "bg_btn_hover": "#111111",
+        "url_button1": "shopify://collections/all",
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    },
+    "16363570511ea1b64e": {
+      "type": "section-banner-v10",
+      "settings": {
+        "title_section": "",
+        "color_heading": "#ff0000",
+        "sub_heading": "",
+        "title_banner1": "Hamburger",
+        "link_banner1": "shopify://collections/all",
+        "title_banner2": "Hamburger",
+        "link_banner2": "shopify://collections/all",
+        "title_banner3": "Hamburger",
+        "link_banner3": "shopify://collections/all",
+        "title_banner4": "Hamburger",
+        "link_banner4": "shopify://collections/all",
+        "title_banner5": "Hamburger",
+        "link_banner5": "shopify://collections/all",
+        "title_banner6": "Hamburger",
+        "link_banner6": "shopify://collections/all",
+        "title_banner7": "Hamburger",
+        "link_banner7": "shopify://collections/all",
+        "title_banner8": "Hamburger",
+        "link_banner8": "shopify://collections/all",
+        "title_banner9": "Hamburger",
+        "link_banner9": "shopify://collections/all",
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    },
+    "1635845663fa75cd88": {
+      "type": "section-product-v3",
+      "settings": {
+        "title_heading": "",
+        "color_title": "#7d7b7b",
+        "sub_title": "PRODUCT THIS WEEK",
+        "color_sub_title": "#111111",
+        "select_collection": "best-seller",
+        "products_limit": 3,
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    },
+    "1635845689c3f38ebc": {
+      "type": "section-instagram-v3",
+      "settings": {
+        "title_content": "",
+        "link_insta": "",
+        "ins_userid": "",
+        "ins_access_token": "3672948962.0f64772.430edb7f711e4665b59777c54d1ed9ce",
+        "ins_limit_number": "8",
+        "item_icon": "fa fa-instagram",
+        "margin_top": "",
+        "margin_bottom": ""
+      }
+    }
+  },
+  "order": [
+    "16358455843c79843d",
+    "1635845588fd313569",
+    "1635845631e7a42e88",
+    "16358456355ed90dc3",
+    "16363570511ea1b64e",
+    "1635845663fa75cd88",
+    "1635845689c3f38ebc"
+  ]
+}
